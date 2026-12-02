@@ -58,7 +58,7 @@
         'automattic/jetpack-backup' => array(
             'pretty_version' => '5.3.2-alpha.1796142225',
             'version' => '5.3.2.0-alpha1796142225',
-            'reference' => 'b7df26922083ffda202dded39e69a133a31e6b3a',
+            'reference' => '9f1d2b2a5079f75a0a90731960ce3dfed9cf2848',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-backup',
             'aliases' => array(),
@@ -209,9 +209,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-my-jetpack' => array(
-            'pretty_version' => '6.20.2-alpha.1796215142',
-            'version' => '6.20.2.0-alpha1796215142',
-            'reference' => '44c595bf886eb9529a9a5212ffe9d1b7de98b7c2',
+            'pretty_version' => '6.21.0-alpha.1796222107',
+            'version' => '6.21.0.0-alpha1796222107',
+            'reference' => '203601541c0667a3b989e4c844927753283fe2cd',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
