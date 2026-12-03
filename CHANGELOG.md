@@ -57,6 +57,7 @@ This is an alpha version! The changes listed here are not final.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 - Safe Mode: Show the WordPress.com address correctly instead of reversed after Safe Mode checks the connection again.
+- Show the known-threats warning in the backup details and on the restore screen. Before, it only appeared when a restore point was exactly the start of its backup.
 - Stop the upgrade screen from briefly offering Jetpack Security before Jetpack Pro.
 
 ## [4.0] - 2026-11-04
