@@ -52,6 +52,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix the Overview showing a product's old status after a feature is switched on or off on the Features tab.
 - My Jetpack: Fix the Security and Growth filters on the Features tab showing no features.
 - My Jetpack: Give each purchase page a heading for screen readers.
+- My Jetpack: Give the connection screen a heading for screen readers.
 - My Jetpack: Keep Connect disabled in VaultPress Backup's details while the Backup plugin is being activated.
 - My Jetpack: Keep the purchase buttons in line on upgrade pages when prices cannot be loaded.
 - My Jetpack: Line up the last feature row's name with its values on upgrade pages.
