@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Abilities: Make Backup's abilities available to AI agents by default.
+- Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Dashboard: Switch between My Jetpack and the Backup dashboard without a page load.
 - Load the Backup page faster on return visits by caching the storage figures and plan check for five minutes.
 - My Jetpack: Call the header's connection panel and its button "Jetpack Connection", without repeating it in the button's name during a connection error.
