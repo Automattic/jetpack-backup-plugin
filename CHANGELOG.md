@@ -28,6 +28,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show the last backup time on the Backup card.
 - My Jetpack: Show the WordPress.com connection screen made for your site's plugins when you connect your account from a product card.
 - My Jetpack: Show the WordPress.com connection screen made for your site's plugins when you connect your account from the Features tab.
+- My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Safe Mode: Show the Jetpack Safe Mode admin bar item while the choice is still pending, style it on the front end of the site too, and have it open My Jetpack from Jetpack pages that can't show the Safe Mode screen.
 - Update package dependencies.
 
