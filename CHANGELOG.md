@@ -33,6 +33,9 @@ This is an alpha version! The changes listed here are not final.
 - Safe Mode: Show the Jetpack Safe Mode admin bar item while the choice is still pending, style it on the front end of the site too, and have it open My Jetpack from Jetpack pages that can't show the Safe Mode screen.
 - Update package dependencies.
 
+### Removed
+- Remove the legacy dashboard. The `rsm_jetpack_ui_modernization_backup` filter no longer restores it.
+
 ### Fixed
 - Activity Log: Fix a loop that could flood the database with writes when the Activity Log is first switched on.
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
