@@ -45,6 +45,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Show clearer messages when the connect request to your site fails, for example because its REST API is disabled or a PHP error broke the response.
 - Connection: Stop showing a connection error notice for a request signature mismatch, which reconnecting rarely fixes.
 - Connection screen: Show an error with a retry when the plan check fails, instead of redirecting to checkout.
+- Dashboard: When backups have stopped for lack of storage, show the storage-full notice and the backup list instead of the whole-page backup error or first-backup progress.
 - Footer: Show the Features link to administrators only.
 - Format numbers in the site's full locale, so Traditional Chinese sites read 萬 instead of 万.
 - Hide the "Use license key" link where it can't be used, such as in Offline Mode.
