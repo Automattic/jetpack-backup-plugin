@@ -11,6 +11,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 
+### Fixed
+- My Jetpack: Show Jetpack Pro alongside Backup in the pricing table and keep the "Popular upgrade" label readable.
+
 ## [4.1] - 2026-12-10
 ### Added
 - Connection: Note that moving a Jetpack plan is an additional step when transferring connection ownership, and link to the support doc on transferring a plan. [#54527]
