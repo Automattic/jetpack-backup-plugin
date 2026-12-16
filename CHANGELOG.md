@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
+- My Jetpack: Show consistent discount percentages and billing periods when comparing upgrade offers.
 - My Jetpack: Show Jetpack Pro alongside Backup in the pricing table and keep the "Popular upgrade" label readable.
 
 ## [4.1] - 2026-12-10
