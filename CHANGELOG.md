@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
+- My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
 
 ### Fixed
 - My Jetpack: Show Jetpack Pro alongside Backup in the pricing table and keep the "Popular upgrade" label readable.
