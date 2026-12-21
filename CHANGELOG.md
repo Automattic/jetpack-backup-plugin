@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show what your plan includes in a feature's details on the Features tab, instead of free and paid tiers, when you already pay for it.
 
 ### Fixed
+- Abilities: Stop asking WordPress.com for the site's plan each time abilities load, which sent repeated requests on sites using plugins like Elementor.
 - Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 
 ## [4.2] - 2026-12-17
