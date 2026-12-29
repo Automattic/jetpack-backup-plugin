@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
+- Format selected item counts with locale-aware number separators.
 
 ## [4.3] - 2026-12-21
 ### Added
