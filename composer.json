@@ -4,7 +4,7 @@
 	"license": "GPL-2.0-or-later",
 	"type": "library",
 	"require": {
-		"automattic/jetpack-activity-log": "^0.7.18",
+		"automattic/jetpack-activity-log": "^0.7.19-alpha",
 		"automattic/jetpack-autoloader": "^6.0.5",
 		"automattic/jetpack-backup": "^5.4.6-alpha",
 		"automattic/jetpack-composer-plugin": "^5.0.2",
